@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,1,1,pass,..\..\..\Screenshots\swynex task_01_.output.png.png
+T02,Missing or empty input  -- input_b is empty,Invlid input ;no valid output shoul be generated,X(unknown),pending,..\..\..\Screenshots\swynex task_01_.output.png.png
+T03,Constraint violation -- input_a = 2,Invalid input; value must be 0 or 1,0(invalid),pass*,..\..\..\Screenshots\swynex task_01_.output.png.png
